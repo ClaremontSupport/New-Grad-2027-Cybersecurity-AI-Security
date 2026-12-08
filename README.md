@@ -4,7 +4,7 @@ Cybersecurity and AI security jobs open to new grads and early career hires, upd
 
 Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/ClaremontSupport/Summer2027-Cybersecurity-AI-Security-Internships).
 
-Last updated Dec 6, 2026.
+Last updated Dec 8, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
