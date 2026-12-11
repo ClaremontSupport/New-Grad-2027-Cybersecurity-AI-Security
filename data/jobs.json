@@ -1,14 +1,5 @@
 [
  {
-  "id": "it-security-compliance-specialist-i-early-career-ehra-at-state-of-north-carolina-2288ad",
-  "company": "State of North Carolina",
-  "title": "IT Security & Compliance Specialist I – Early Career – EHRA",
-  "location": "Wake County, NC",
-  "url": "https://infosecjobs.io/jobs/it-security-compliance-specialist-i-early-career-ehra-at-state-of-north-carolina-2288ad",
-  "posted": "2026-12-08",
-  "closed": null
- },
- {
   "id": "graduate-software-engineer-defence-security-2027-start-at-cambridge-consultants-263576",
   "company": "Cambridge Consultants",
   "title": "Graduate Software Engineer – Defence & Security (2027 start)",
@@ -88,5 +79,14 @@
   "url": "https://infosecjobs.io/jobs/security-engineer-new-grad-at-stripe-d67635",
   "posted": "2026-11-20",
   "closed": null
+ },
+ {
+  "id": "it-security-compliance-specialist-i-early-career-ehra-at-state-of-north-carolina-2288ad",
+  "company": "State of North Carolina",
+  "title": "IT Security & Compliance Specialist I – Early Career – EHRA",
+  "location": "Wake County, NC",
+  "url": "https://infosecjobs.io/jobs/it-security-compliance-specialist-i-early-career-ehra-at-state-of-north-carolina-2288ad",
+  "posted": "2026-12-08",
+  "closed": "2026-12-11"
  }
 ]
