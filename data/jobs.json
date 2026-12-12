@@ -39,17 +39,8 @@
   "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
   "company": "SpaceX",
   "title": "New Graduate Engineer, Software Security – '26/'27 (Starlink)",
-  "location": "Hawthorne, CA +2 more",
+  "location": "Hawthorne, CA",
   "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
-  "posted": "2026-11-20",
-  "closed": null
- },
- {
-  "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
-  "company": "SpaceX",
-  "title": "New Graduate Engineer, Software Security – '26/'27 (Starlink)",
-  "location": "Redmond, WA",
-  "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
   "posted": "2026-11-20",
   "closed": null
  },
@@ -88,5 +79,14 @@
   "url": "https://infosecjobs.io/jobs/it-security-compliance-specialist-i-early-career-ehra-at-state-of-north-carolina-2288ad",
   "posted": "2026-12-08",
   "closed": "2026-12-11"
+ },
+ {
+  "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
+  "company": "SpaceX",
+  "title": "New Graduate Engineer, Software Security – '26/'27 (Starlink)",
+  "location": "Redmond, WA",
+  "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
+  "posted": "2026-11-20",
+  "closed": "2026-12-12"
  }
 ]
