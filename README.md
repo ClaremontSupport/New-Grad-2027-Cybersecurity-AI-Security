@@ -2,7 +2,7 @@
 
 Cybersecurity and AI security jobs open to new grads and early career hires, updated every day from [infosecjobs.io](https://infosecjobs.io/entry-level/new-grad). Each link opens the job on infosecjobs.io with the employer’s own apply link. Newest first. A job that closes stays here struck through for a few days.
 
-Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/ClaremontSupport/Summer2027-Cybersecurity-AI-Security-Internships).
+Looking for internships? See [Summer 2027 Cybersecurity and AI Security Internships](https://github.com/infosecjobsio/Summer2027-Cybersecurity-AI-Security-Internships).
 
 Last updated Dec 15, 2026.
 
