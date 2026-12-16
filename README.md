@@ -8,15 +8,15 @@ Last updated Dec 16, 2026.
 
 | Company | Job | Location | Apply | Date posted |
 | --- | --- | --- | --- | --- |
-| Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/jobs/2027-security-software-engineer-early-career-at-roblox-d0934c?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Dec 16 |
-| Cambridge Consultants | Graduate Software Engineer – Defence \& Security \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/jobs/graduate-software-engineer-defence-security-2027-start-at-cambridge-consultants-263576?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 21 |
-| Omnea | Security Associate | London | [Apply](https://infosecjobs.io/jobs/security-associate-at-omnea-2ea73d?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 21 |
-| Applied Intuition | Cybersecurity Software Engineer – New Grad \(2027\) | Sunnyvale | [Apply](https://infosecjobs.io/jobs/cybersecurity-software-engineer-new-grad-2027-at-applied-intuition-e6fafb?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 21 |
-| SpaceX | New Graduate Engineer, Security Software \(Starshield\) | Washington, DC \+1 more | [Apply](https://infosecjobs.io/jobs/new-graduate-engineer-security-software-starshield-at-spacex-c1fece?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 20 |
-| SpaceX | New Graduate Engineer, Software Security – '26/'27 \(Starlink\) | Hawthorne, CA | [Apply](https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 20 |
-| Affirm | Internal Auditor I, Early Career | New York, NY | [Apply](https://infosecjobs.io/jobs/internal-auditor-i-early-career-at-affirm-ed753a?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 20 |
-| Anduril Industries | 2027 New Grad Information Security Engineer | Costa Mesa, CA | [Apply](https://infosecjobs.io/jobs/2027-new-grad-information-security-engineer-at-anduril-industries-fe8c6d?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 20 |
-| Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/jobs/security-engineer-new-grad-at-stripe-d67635?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Nov 20 |
+| Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | [Apply](https://infosecjobs.io/j/d0934c/gh) | Dec 16 |
+| Cambridge Consultants | Graduate Software Engineer – Defence \& Security \(2027 start\) | United Kingdom | [Apply](https://infosecjobs.io/j/263576/gh) | Nov 21 |
+| Omnea | Security Associate | London | [Apply](https://infosecjobs.io/j/2ea73d/gh) | Nov 21 |
+| Applied Intuition | Cybersecurity Software Engineer – New Grad \(2027\) | Sunnyvale | [Apply](https://infosecjobs.io/j/e6fafb/gh) | Nov 21 |
+| SpaceX | New Graduate Engineer, Security Software \(Starshield\) | Washington, DC \+1 more | [Apply](https://infosecjobs.io/j/c1fece/gh) | Nov 20 |
+| SpaceX | New Graduate Engineer, Software Security – '26/'27 \(Starlink\) | Hawthorne, CA | [Apply](https://infosecjobs.io/j/373a31/gh) | Nov 20 |
+| Affirm | Internal Auditor I, Early Career | New York, NY | [Apply](https://infosecjobs.io/j/ed753a/gh) | Nov 20 |
+| Anduril Industries | 2027 New Grad Information Security Engineer | Costa Mesa, CA | [Apply](https://infosecjobs.io/j/fe8c6d/gh) | Nov 20 |
+| Stripe | Security Engineer, New Grad | Dublin | [Apply](https://infosecjobs.io/j/d67635/gh) | Nov 20 |
 | SpaceX | ~~New Graduate Engineer, Software Security – '26/'27 \(Starlink\)~~ | Redmond, WA | Closed | Nov 20 |
 
 Built from the public list at https://infosecjobs.io/lists/new-grad.json.
