@@ -1,5 +1,14 @@
 [
  {
+  "id": "it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
+  "company": "Federal Energy Regulatory Commission",
+  "title": "IT Cybersecurity Specialist (Recent Grad)",
+  "location": "District of Columbia, DC",
+  "url": "https://infosecjobs.io/jobs/it-cybersecurity-specialist-recent-grad-at-federal-energy-regulatory-commission-90029b",
+  "posted": "2026-12-17",
+  "closed": null
+ },
+ {
   "id": "2027-security-software-engineer-early-career-at-roblox-d0934c",
   "company": "Roblox",
   "title": "[2027] Security Software Engineer, Early Career",
@@ -45,15 +54,6 @@
   "closed": null
  },
  {
-  "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
-  "company": "SpaceX",
-  "title": "New Graduate Engineer, Software Security – '26/'27 (Starlink)",
-  "location": "Hawthorne, CA",
-  "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
-  "posted": "2026-11-20",
-  "closed": null
- },
- {
   "id": "internal-auditor-i-early-career-at-affirm-ed753a",
   "company": "Affirm",
   "title": "Internal Auditor I, Early Career",
@@ -81,12 +81,12 @@
   "closed": null
  },
  {
-  "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
+  "id": "new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
   "company": "SpaceX",
   "title": "New Graduate Engineer, Software Security – '26/'27 (Starlink)",
-  "location": "Redmond, WA",
-  "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-338982",
+  "location": "Hawthorne, CA",
+  "url": "https://infosecjobs.io/jobs/new-graduate-engineer-software-security-26-27-starlink-at-spacex-373a31",
   "posted": "2026-11-20",
-  "closed": "2026-12-12"
+  "closed": "2026-12-17"
  }
 ]
